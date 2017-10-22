@@ -8,9 +8,9 @@ Order of face detection
 
 
 Detecting if the image is a closeup
-1. Compare the sizes of the original Image and
- 
-$$frac{Area occupied by face ( in pixels)}{Area of the original image}
+1. Compare the sizes of the original Image and the area bound by face
+
+
 2. Apply heuristics based on several training images - And manually classifying those training images 
 
 Challenges 
