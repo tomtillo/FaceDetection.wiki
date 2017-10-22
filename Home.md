@@ -1,6 +1,7 @@
 # Face Detection using Viola-Jones Algorithm and OpenCV2
 
 We can modify the Viola Jones Algorithm within a python script to scan for all the face-like portions of an image - Whether it is a single face in an image 
+![](https://github.com/tomtillo/FaceDetection/blob/master/orig_image_24.jpg)
 
 Or a group of faces
 
